@@ -1,0 +1,4 @@
+AddType application/javascript .js .mjs
+AddType text/css .css
+AddType image/png .png
+AddType image/jpeg .jpg .jpeg
